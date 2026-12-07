@@ -4,7 +4,7 @@
 
 **[Download the Windows ZIP](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases/tag/v1.0.0-rc.3) · [下載 Windows ZIP](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases/tag/v1.0.0-rc.3)**
 
-[Quick Start](#quick-start) · [快速安裝](#快速安裝) · [Detailed installation guide · 詳細安裝指南](docs/EASYINSTALLER_INSTALL.md)
+[Quick Start](#quick-start) · [快速安裝](#快速安裝) · [Screenshots · 畫面預覽](#screenshots-畫面預覽) · [Detailed installation guide · 詳細安裝指南](docs/EASYINSTALLER_INSTALL.md)
 
 ## English
 
@@ -33,6 +33,13 @@ Garmin/              ← Select this folder
 ```
 
 For **map updates**, prepare a new SD card with the updated Garmin data and run **StreetPilot Map Installer** again. Keep both apps installed. For **APK updates**, keep the original signing identity. Use **Export signing key** for a password-protected backup and **Import signing key** to restore it. [Installation and signing help](docs/EASYINSTALLER_INSTALL.md#english)
+
+### Screenshots 畫面預覽
+
+| Windows EasyInstaller · Windows 安裝工具 | StreetPilot Map Installer · 地圖安裝工具 |
+| --- | --- |
+| <a href="docs/images/easyinstaller-rc3-windows.png"><img src="docs/images/easyinstaller-rc3-windows.png" width="360" alt="EasyInstaller RC.3 with fields for the original APK, Garmin folder, and destination SD card · 顯示原始 APK、Garmin 資料夾及目標 SD 卡欄位的 RC.3 安裝工具"></a> | <a href="docs/images/streetpilot-map-installer-rc3-emulator.png"><img src="docs/images/streetpilot-map-installer-rc3-emulator.png" width="360" alt="StreetPilot Map Installer prompting to update Garmin data or keep the existing data · StreetPilot 地圖安裝工具顯示更新或保留 Garmin 資料的選項"></a> |
+| Released RC.3 Windows app running under Wine.<br>發行版 RC.3 Windows 程式於 Wine 環境中的畫面。 | RC.3 Map Installer in an Android emulator with test data.<br>RC.3 地圖安裝工具於 Android 模擬器中使用測試資料的畫面。 |
 
 ### Compatibility and downloads
 
