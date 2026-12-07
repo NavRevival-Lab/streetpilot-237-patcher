@@ -1,241 +1,51 @@
-# StreetPilot 2.37 Compatibility Patcher
+# StreetPilot EasyInstaller
 
-Compatibility tooling for running a user-supplied copy of StreetPilot 2.37 on
-selected newer Android devices.
+[English](#english) · [繁體中文](#繁體中文)
 
-> [!IMPORTANT]
-> This is an independent compatibility project. It is not affiliated with,
-> sponsored by, approved by, or endorsed by Garmin.
+## English
 
-## Start here
+**StreetPilot EasyInstaller 1.0.0 RC.3** is the recommended download for preparing an installation card for the validated ApplePie workflow. Extract the Windows x64 ZIP and run **StreetPilot EasyInstaller.exe**. Select your supported StreetPilot 2.37 APK, the complete Garmin folder and the destination card. EasyInstaller guides first-run dependency setup, then generates and signs both APKs on your PC. The validated device installation uses File Manager and the separate Map Installer handles later map updates. [RC.3 Windows download](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases/tag/v1.0.0-rc.3) · [English installation guide](docs/EASYINSTALLER_INSTALL.md#english)
 
-- Download the patcher from [GitHub Releases](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases).
-- For **Tech Preview v0.9.0**, follow the
-  [detailed Windows/ADB installation guide](docs/TECH_PREVIEW_INSTALL.md).
-- For references to original application/data materials, consult the
-  [Mobile01 discussion started by user **k-gg**](https://www.mobile01.com/topicdetail.php?f=228&t=6715746)
-  and locate the MediaFire download link in that discussion yourself.
-  **NavRevival-Lab does not host, maintain, or control those external files or
-  download links.** Use only materials you have the right to use.
+Use Windows 10 or 11 x64 and an ApplePie head unit that can run ARM32 applications and install the APKs through File Manager. Physical RC.3 installation and independent map updates were confirmed on the project owner's ApplePie setup. Other hardware and firmware require separate validation. [Hardware and limitations](docs/EASYINSTALLER_INSTALL.md#requirements-and-limits)
 
-The forum discussion and its third-party download links are not official
-Garmin distribution channels. Their contents and availability can change and
-are not verified by this project. A filename alone does not establish APK
-compatibility: the v0.9.0 patcher requires the exact source SHA-256 documented
-in the installation guide. Do not install the original APK directly; patch it
-on the PC first.
+The only supported input APK has SHA-256 `b71ca8080ae11eceb37034d2aa0d15547b5e556958bff45f4c3533915d7e5105`. Supply your own lawfully obtained APK and Garmin data, with the necessary rights to modify and use them. Preserve the full Garmin directory, including the hidden `.System` folder.
 
-> [!WARNING]
-> **Do not launch StreetPilot until the entire Garmin data folder has been
-> copied to ApplePie and a final `adb push --sync` pass reports zero files
-> needing transfer.** Include the maps, hidden `.System` folder, and supplied
-> language/voice resources. An incomplete copy has been observed without
-> displayed transfer errors and prevented successful startup in Chinese until
-> the data was synchronized again. See the installation guide for the repeat
-> sync procedure.
+### Historical Tech Preview
 
-## Project status
+The earlier v0.9.0 Tech Preview used ADB and manual file transfer. Its release asset and ADB instructions remain available for historical reference. [Tech Preview release](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases/tag/v0.9.0-tech-preview) · [Historical ADB guide](docs/TECH_PREVIEW_INSTALL.md)
 
-The project is being released in stages.
+### Historical community references
 
-| Release stage | Intended users | Installation experience |
-| --- | --- | --- |
-| **Current: Tech Preview** | Technically experienced testers | Requires ADB, Android debugging access, and manual file transfer |
-| **In development: user-friendly releases** | General users | Intended to provide a guided patching, validation, and installation workflow |
+The [Mobile01 discussion started by user **k-gg**](https://www.mobile01.com/topicdetail.php?f=228&t=6715746) provides historical background on StreetPilot 2.37 and its use on Android devices.
 
-The Tech Preview is an early public release for compatibility testing. It is
-not the final form of the patcher. A user-friendly release is in development,
-with later releases expected to reduce the
-amount of manual ADB work, provide clearer validation and diagnostics, and make
-device preparation easier.
+NavRevival-Lab does not host, maintain, verify, or control third-party software or data referenced in external discussions. Users must independently ensure they have the rights to obtain, modify, and use their application and map data. A matching SHA-256 identifies the APK bytes supported by EasyInstaller. Licensing authorization is separate.
 
-No release date or compatibility with every Android device is guaranteed.
+### Distribution and license
 
-## What the patcher does
+The **Assets** section contains the Windows ZIP, its checksum and the matching Temurin source archives. GitHub's automatically generated **Source code** ZIP and tarball contain this public repository's documentation and license files. The private EasyInstaller application source is outside this repository.
 
-The patcher is designed to:
+This independent compatibility project supplies no original or patched StreetPilot APKs or Garmin maps. It is not affiliated with, sponsored by, approved by, or endorsed by Garmin. Garmin and StreetPilot are trademarks of their respective owner. The project-owned RC.3 binary and recipe have a separate license. Bundled third-party components retain their own terms. [RC.3 binary license](LICENSE) · [Historical Tech Preview license](licenses/TECH-PREVIEW-v0.9.0.txt)
 
-- accept a supported, user-supplied StreetPilot 2.37 APK;
-- verify that the supplied APK matches a supported source version;
-- apply the required Android compatibility changes locally;
-- produce a patched APK for the user's own device; and
-- provide release-specific installation and data-placement instructions.
+## 繁體中文
 
-Exact supported APK hashes, device requirements, patch behavior, and
-installation steps are documented in each release's notes and included guide.
+**StreetPilot EasyInstaller 1.0.0 RC.3** 是在已驗證的 ApplePie 安裝流程中，製作安裝記憶卡的建議版本。完整解壓縮 Windows x64 ZIP 後，執行 **StreetPilot EasyInstaller.exe**。選取支援的 StreetPilot 2.37 APK、完整的 Garmin 資料夾及目標記憶卡。程式會引導首次設定，並在電腦本機產生及簽署兩個 APK。已驗證的車機安裝流程使用檔案管理員，日後可透過獨立的地圖安裝工具更新地圖。 [RC.3 Windows 下載](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases/tag/v1.0.0-rc.3) · [繁體中文安裝指南](docs/EASYINSTALLER_INSTALL.md#繁體中文)
 
-## Features of the patched application
+請使用 Windows 10 或 11 x64，以及可執行 ARM32 應用程式並能透過檔案管理員安裝 APK 的 ApplePie 車機。專案維護者已在其 ApplePie 實機確認 RC.3 安裝及獨立地圖更新。其他硬體及韌體版本仍需個別驗證。 [硬體需求與限制](docs/EASYINSTALLER_INSTALL.md#需求與限制)
 
-The following behavior has been reported on the tested ApplePie setup:
+唯一支援的輸入 APK，其 SHA-256 為 `b71ca8080ae11eceb37034d2aa0d15547b5e556958bff45f4c3533915d7e5105`。請自行準備合法取得的 APK 及 Garmin 資料，並確認具備修改及使用所需的權利。請保留完整的 Garmin 目錄，包括隱藏的 `.System` 資料夾。
 
-- **Satellite signals:** StreetPilot can display native GNSS/satellite signal
-  information.
-- **Media playback during navigation:** announcements temporarily lower the
-  current media volume (audio ducking), allowing navigation guidance alongside
-  media playback.
-- **StreetPilot-only mute:** StreetPilot's Mute control silences its guidance
-  while other media continue playing.
-- **Google voice input:** use Google speech recognition to enter text into the
-  destination/search field, then **press Enter** to submit it. Recognizing the
-  words is not the final search action.
+### 歷史技術預覽版
 
-For an English-language ApplePie, the reported command for switching the device
-to Traditional Chinese is:
+先前的 v0.9.0 技術預覽版使用 ADB 及手動檔案傳輸。該版本的下載檔及 ADB 操作指南仍保留供歷史參考。 [技術預覽版](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases/tag/v0.9.0-tech-preview) · [歷史 ADB 操作指南](docs/TECH_PREVIEW_INSTALL.md)
 
-```text
-adb shell settings put system system_locales zh-Hant-TW
-```
+### 歷史社群討論參考
 
-This changes the ApplePie's system locale, not just StreetPilot's language. The
-[installation guide](docs/TECH_PREVIEW_INSTALL.md) gives the PowerShell command
-for a selected device. Chinese map/language resources must still be supplied and
-fully synchronized before first launch.
+[Mobile01 網友 **k-gg** 所發起的討論串](https://www.mobile01.com/topicdetail.php?f=228&t=6715746)提供 StreetPilot 2.37 及其於 Android 裝置上使用的歷史背景資訊。
 
-## What this project does not provide
+NavRevival-Lab 並未提供、維護、驗證或管理外部討論所提及的第三方軟體及地圖資料。使用者應自行確認具有合法取得、修改及使用相關軟體與資料的權利。SHA-256 雜湊值相符可確認 APK 符合 EasyInstaller 支援的檔案版本。著作權授權須另行確認。
 
-This repository and its release packages do **not** contain or distribute:
+### 發行方式與授權
 
-- the original Garmin StreetPilot APK;
-- Garmin maps, voices, vehicle files, traffic data, or other Garmin content;
-- product keys, activation material, or signing keys belonging to another
-  party; or
-- a license to use any third-party software or data.
+發行頁的 **Assets** 區列有 Windows ZIP、校驗檔及相符的 Temurin 原始碼封存檔。GitHub 自動產生的 **Source code** ZIP 及 tar.gz 包含此公開儲存庫的文件與授權檔。EasyInstaller 的私人應用程式原始碼位於此儲存庫之外。
 
-You must provide your own legally obtained copy of the supported application
-and any required data. You are responsible for ensuring that your possession,
-modification, installation, and use of those materials are lawful in your
-jurisdiction.
-
-## Downloading a release
-
-Download the patcher only from this repository's
-[Releases](https://github.com/NavRevival-Lab/streetpilot-237-patcher/releases) page.
-
-For each release:
-
-1. Read the release notes and confirm that your device and source APK are
-   supported.
-2. Download the release ZIP and obtain its SHA-256 checksum from the release
-   assets or the version-specific installation guide. The v0.9.0 checksum file
-   is also available [in this repository](checksums/StreetPilot_ApplePie_Patcher_TechPreview_release_v0.9.0.zip.sha256).
-3. Verify the ZIP checksum before opening it.
-4. Extract the complete ZIP to a new folder.
-5. Read the included instructions before running any script or executable.
-
-GitHub's automatic **Source code (zip)** and **Source code (tar.gz)** archives
-contain the repository files at the release tag, not the separately uploaded
-patcher. For v0.9.0, select
-`StreetPilot_ApplePie_Patcher_TechPreview_release_v0.9.0.zip` under Assets.
-
-Do not download repackaged patcher copies from third-party mirrors. The Mobile01
-discussion is a reference for third-party original materials, not an alternative
-patcher source. The license permits sharing a link to the official release page,
-but not redistributing the release files themselves.
-
-## Current Tech Preview requirements
-
-The current Tech Preview is intended for users who are already comfortable
-with Android debugging tools. Depending on the release and target device, you
-may need:
-
-- a Windows PC;
-- Android Platform Tools (`adb`);
-- USB debugging or wireless debugging enabled on the Android device;
-- permission to install an older-target Android application through ADB;
-- the exact supported StreetPilot 2.37 APK; and
-- access to the storage location used for the application's required data.
-
-Newer Android versions may restrict normal file-manager access to application
-data directories. The Tech Preview therefore uses ADB for installation and,
-when required, for transferring files to the correct application-owned
-location.
-
-For v0.9.0, the package reports testing on **Exploter ApplePie AI-996B** only.
-Other ApplePie variants and non-ApplePie devices are not validated by this
-release. The device must support **32-bit ARM applications**; the preview does
-not add ARM32 support to a 64-bit-only Android installation.
-
-Follow the [v0.9.0 installation guide](docs/TECH_PREVIEW_INSTALL.md) for source
-APK checks, third-party data preparation, wireless ADB pairing, installation,
-repeated `--sync` data transfer, first-launch checks, Traditional Chinese setup,
-and troubleshooting. The original README inside
-the ZIP remains useful; this online guide supplies additional detail. Commands
-and file locations may change in later releases.
-
-## User-friendly releases in development
-
-The planned user-friendly workflow is intended to guide users through:
-
-- selecting their own original APK;
-- validating the APK before modification;
-- creating the compatible APK locally;
-- preparing the required data layout;
-- installing the application with fewer manual steps; and
-- diagnosing common device, permission, and connection problems.
-
-Until such a release is published, users who are not comfortable with ADB
-should wait rather than improvise installation commands.
-
-## Safety and limitations
-
-This project modifies application binaries and interacts with Android
-installation and storage mechanisms. Before proceeding:
-
-- back up the original APK and all application data;
-- keep navigation data on separate backup media where practical;
-- confirm that ADB is connected to the intended device;
-- do not disconnect or power off the device during an active installation or
-  file-transfer operation; and
-- do not perform installation, testing, or troubleshooting while driving.
-
-The patcher is experimental. A release may fail on an untested device, Android
-build, screen configuration, or vendor-modified system. Successful operation on
-one device does not guarantee operation on another.
-
-## Reporting a problem
-
-When opening an issue, include only the information needed to reproduce the
-problem:
-
-- patcher release version;
-- device make and model;
-- Android version;
-- whether USB or wireless ADB was used;
-- the step that failed;
-- the exact error message; and
-- a sanitized diagnostic log, if requested by the release guide.
-
-Before posting, remove personal or identifying information such as usernames,
-email addresses, computer names, local account paths, IP addresses, Wi-Fi
-network names, device serial numbers, and unrelated application data.
-
-Do **not** upload your original or patched StreetPilot APK, Garmin data, maps,
-private signing material, or other proprietary files to an issue.
-
-## Binary distribution and source availability
-
-This repository is the official release and documentation hub for the patcher.
-The patcher is distributed as compiled binaries; its source code is not
-published in this repository.
-
-## License
-
-The distributed patcher, accompanying scripts, documentation, and patch data
-are proprietary and are governed by the terms in [`LICENSE`](LICENSE), unless
-a particular release expressly states otherwise.
-
-The current license permits personal, non-commercial testing and evaluation of
-an unmodified copy. It does not permit redistribution, mirroring, repackaging,
-modification, sublicensing, or commercial distribution.
-
-The project license applies only to the project-owned material it covers. It
-does not grant any rights to Garmin software, maps, data, or trademarks, or to
-materials obtained through third-party download links. Those materials remain
-subject to their respective owners' terms.
-
-## Trademark notice
-
-Garmin and StreetPilot are trademarks of their respective owner. All other
-product names and trademarks belong to their respective owners. Their use here
-is solely to identify software compatibility.
-
+本專案為獨立相容性改善計畫，不提供 StreetPilot 原始或修改後的 APK，亦不提供 Garmin 地圖。本專案與 Garmin 無隸屬、贊助或合作關係，亦未獲 Garmin 核准或背書。Garmin 和 StreetPilot 為其權利人的商標。RC.3 的專案自有程式及修補資料適用專案授權。隨附的第三方元件依各自條款授權。 [RC.3 二進位授權](LICENSE) · [歷史技術預覽版授權](licenses/TECH-PREVIEW-v0.9.0.txt)

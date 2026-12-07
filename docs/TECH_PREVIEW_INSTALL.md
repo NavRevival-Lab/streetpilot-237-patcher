@@ -1,6 +1,8 @@
-# Tech Preview v0.9.0: Windows / ApplePie installation guide
+# Historical Tech Preview v0.9.0 — Windows / ApplePie installation guide
 
-This guide covers `StreetPilot_ApplePie_Patcher_TechPreview_release_v0.9.0.zip`.
+For the graphical RC.3 workflow, see the [EasyInstaller guide](EASYINSTALLER_INSTALL.md).
+
+This historical guide covers `StreetPilot_ApplePie_Patcher_TechPreview_release_v0.9.0.zip`.
 It expands the instructions inside that ZIP; it does not change the patcher
 executable or the already-published release asset.
 
@@ -38,7 +40,7 @@ this procedure.
 Perform the entire installation while parked. Do not operate the PC or debug
 the device while driving.
 
-## 2. Download the patcher and original materials
+## 2. Obtain the patcher and prepare your own materials
 
 ### Patcher: GitHub
 
@@ -62,39 +64,23 @@ The internal `SHA256SUMS.txt` lists the executable's hash. It is not a checksum
 of the outer ZIP. The ZIP checksum is provided below and in the
 [separate checksum file](../checksums/StreetPilot_ApplePie_Patcher_TechPreview_release_v0.9.0.zip.sha256).
 
-### Original application and data: third-party community references
+### User-supplied application and data · 使用者自行準備的應用程式與資料
 
-For references to original application/data materials, consult this Mobile01
-discussion started by user **k-gg**:
+Use your own lawfully obtained APK and Garmin data. Confirm that you have the necessary rights to obtain, modify and use them. The preview requires the exact input checksum listed below.
 
-[Mobile01: StreetPilot 2.37 community discussion](https://www.mobile01.com/topicdetail.php?f=228&t=6715746)
+請自行使用合法取得的 APK 及 Garmin 資料，並確認具有取得、修改及使用所需的權利。本預覽版僅接受符合下列校驗值的 APK。
 
-Read the discussion and locate its MediaFire download link yourself.
-**NavRevival-Lab does not host, maintain, or control the external files or
-download links.** The thread attribution identifies who started the discussion;
-it does not establish who owns or maintains any linked download folder.
+#### Historical community references
 
-Using the references in that discussion, look for the supported original APK named
-`StreetPilot_2.37(2019.10.23).apk` and the archives holding the Garmin data.
-Download only materials you are authorized to use. Download all required parts
-if an archive is split into multiple volumes, then extract with a tool that
-supports that archive format. The v0.9.0 patcher itself must still come from
-GitHub, not a third-party copy.
+The [Mobile01 discussion started by user **k-gg**](https://www.mobile01.com/topicdetail.php?f=228&t=6715746) provides historical background on StreetPilot 2.37 and its use on Android devices.
 
-> [!NOTE]
-> The external file listings could not be independently verified when this
-> guide was prepared. Third-party links, contents, and filenames may change,
-> and downloads may become unavailable. Treat the APK name above as the
-> required input name, not a guarantee that it is currently present. Verify
-> the actual APK hash below. If the required file or a complete archive is
-> missing, stop and report that problem; do not substitute a different APK.
+NavRevival-Lab does not host, maintain, verify, or control third-party software or data referenced in external discussions. Users must independently ensure they have the rights to obtain, modify, and use their application and map data. A matching SHA-256 identifies the APK bytes supported by EasyInstaller. Licensing authorization is separate.
 
-The forum discussion and third-party download links are not official Garmin
-distribution channels. Availability at an external URL is not proof of
-permission to use or redistribute the files. The
-project's license does not license the original APK, maps, voices, activation
-material, or other third-party content. Do not bypass activation or use another
-device's identity/registration material.
+#### 歷史社群討論參考
+
+[Mobile01 網友 **k-gg** 所發起的討論串](https://www.mobile01.com/topicdetail.php?f=228&t=6715746)提供 StreetPilot 2.37 及其於 Android 裝置上使用的歷史背景資訊。
+
+NavRevival-Lab 並未提供、維護、驗證或管理外部討論所提及的第三方軟體及地圖資料。使用者應自行確認具有合法取得、修改及使用相關軟體與資料的權利。SHA-256 雜湊值相符可確認 APK 符合 EasyInstaller 支援的檔案版本。著作權授權須另行確認。
 
 ## 3. Prepare the Windows working folders and verify the downloads
 
@@ -180,7 +166,7 @@ source-hash check; do not edit or rename other binaries to bypass validation.
 
 ## 5. Extract and normalize the Garmin data layout
 
-Extract the data archives obtained through the community references on the PC.
+On the PC, extract the Garmin data you are entitled to use.
 An archive may wrap its contents in extra directories such as `Android`, `data`,
 `com.garmin.android.apps.gmobilext`, or `files`. Locate the **actual Garmin
 folder**, not just the outer archive folder.

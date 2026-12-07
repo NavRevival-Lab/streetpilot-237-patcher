@@ -1,17 +1,27 @@
-StreetPilot 2.37 Compatibility Patcher
-Tech Preview Binary License, Version 1.0
+StreetPilot EasyInstaller 1.0.0 RC.3
+Project Binary License, Version 1.0
 
 Copyright (c) 2026 the copyright holder(s) publishing as LegacyNavTools.
 All rights reserved.
 
 1. DEFINITIONS
 
-"Software" means the StreetPilot 2.37 Compatibility Patcher binary, its
-accompanying scripts, documentation, patch data, and other files distributed
-with this license by LegacyNavTools.
+"Software" means only the project-owned StreetPilot EasyInstaller RC.3
+application binary, compatibility recipe and accompanying project-owned
+documentation expressly distributed under this license. The copyright
+holders of that work are the Licensor. NavRevival-Lab is the release
+publisher.
 
-"Licensor" means the copyright holder or holders who publish the Software
-under the LegacyNavTools name.
+Each third-party component is governed by its own license and notices.
+The permissions, restrictions, termination provisions and other terms
+below apply only to the Software as defined above. They do not limit any
+right to use, copy, modify, redistribute or obtain source for a third-party
+component under its own terms. Bundled terms and notices appear in
+THIRD-PARTY.txt and the linked license directories in the Windows ZIP.
+The applicable corresponding source is provided alongside the binary.
+
+The v0.9.0 Tech Preview retains its original license. See
+licenses/TECH-PREVIEW-v0.9.0.txt.
 
 2. LIMITED PERMISSION
 
@@ -51,26 +61,25 @@ Unless the Licensor gives you prior written permission, you may not:
 (f) use the Software to obtain, distribute, or enable unauthorized access to
     any third-party software, content, service, or device.
 
-You may share a link to the official LegacyNavTools release page, provided you
-do not host or redistribute the Software itself.
+You may share a link to the official NavRevival-Lab release page. The project
+Software remains subject to the restrictions above.
 
 4. USER-SUPPLIED SOFTWARE AND THIRD-PARTY RIGHTS
 
-The Software does not include Garmin StreetPilot, Garmin maps, or other Garmin
-proprietary software or data. You must supply your own legally obtained copy of
+The package supplies no complete Garmin StreetPilot APK or Garmin maps. You must supply your own legally obtained copy of
 any third-party software processed by the Software. You are solely responsible
 for confirming that you have the rights and permissions required to possess,
 copy, modify, install, and use that third-party software in your jurisdiction.
 
 This license grants no rights to Garmin software, maps, data, trademarks, or
 other third-party materials. Garmin and StreetPilot are trademarks of their
-respective owner. The Software and LegacyNavTools are independent and are not
+respective owner. The Software and NavRevival-Lab are independent and are not
 affiliated with, sponsored by, approved by, or endorsed by Garmin.
 
-5. TECH PREVIEW; ASSUMPTION OF RISK
+5. RELEASE CANDIDATE AND ASSUMPTION OF RISK
 
-The Software is an experimental, pre-release technical preview intended for
-technically experienced testers. It may be incomplete, unstable, incompatible
+The Software is an experimental release candidate. It may be incomplete,
+unstable, incompatible
 with some devices, or capable of causing application failure, data loss, or
 device malfunction. You are responsible for maintaining backups and for all
 consequences of installing or using the Software.

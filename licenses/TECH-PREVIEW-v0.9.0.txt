@@ -1,0 +1,126 @@
+StreetPilot 2.37 Compatibility Patcher
+Tech Preview Binary License, Version 1.0
+
+Copyright (c) 2026 the copyright holder(s) publishing as LegacyNavTools.
+All rights reserved.
+
+1. DEFINITIONS
+
+"Software" means the StreetPilot 2.37 Compatibility Patcher binary, its
+accompanying scripts, documentation, patch data, and other files distributed
+with this license by LegacyNavTools.
+
+"Licensor" means the copyright holder or holders who publish the Software
+under the LegacyNavTools name.
+
+2. LIMITED PERMISSION
+
+Subject to this license, the Licensor grants you a limited, revocable,
+non-exclusive, non-transferable, and non-sublicensable permission to:
+
+(a) download and use an unmodified copy of the Software solely for personal,
+    non-commercial testing and evaluation; and
+
+(b) make a reasonable number of backup copies solely for your own permitted
+    use.
+
+No ownership interest is transferred to you. All rights not expressly granted
+are reserved by the Licensor.
+
+3. RESTRICTIONS
+
+Unless the Licensor gives you prior written permission, you may not:
+
+(a) redistribute, publish, upload, mirror, share, or otherwise make the
+    Software or any copy available to another person;
+
+(b) repackage, bundle, sell, rent, lease, sublicense, or commercially exploit
+    the Software;
+
+(c) modify, adapt, translate, patch, or create derivative works of the
+    Software;
+
+(d) reverse engineer, decompile, disassemble, or otherwise attempt to derive
+    the source code or non-public implementation details of the Software,
+    except to the limited extent that applicable law does not permit this
+    restriction;
+
+(e) remove or alter any copyright, license, trademark, attribution, or other
+    proprietary notice; or
+
+(f) use the Software to obtain, distribute, or enable unauthorized access to
+    any third-party software, content, service, or device.
+
+You may share a link to the official LegacyNavTools release page, provided you
+do not host or redistribute the Software itself.
+
+4. USER-SUPPLIED SOFTWARE AND THIRD-PARTY RIGHTS
+
+The Software does not include Garmin StreetPilot, Garmin maps, or other Garmin
+proprietary software or data. You must supply your own legally obtained copy of
+any third-party software processed by the Software. You are solely responsible
+for confirming that you have the rights and permissions required to possess,
+copy, modify, install, and use that third-party software in your jurisdiction.
+
+This license grants no rights to Garmin software, maps, data, trademarks, or
+other third-party materials. Garmin and StreetPilot are trademarks of their
+respective owner. The Software and LegacyNavTools are independent and are not
+affiliated with, sponsored by, approved by, or endorsed by Garmin.
+
+5. TECH PREVIEW; ASSUMPTION OF RISK
+
+The Software is an experimental, pre-release technical preview intended for
+technically experienced testers. It may be incomplete, unstable, incompatible
+with some devices, or capable of causing application failure, data loss, or
+device malfunction. You are responsible for maintaining backups and for all
+consequences of installing or using the Software.
+
+The Licensor may modify, suspend, or discontinue the Software or its
+availability at any time and has no obligation to provide support, maintenance,
+updates, or a final release.
+
+6. NO WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+NON-INFRINGEMENT, ACCURACY, SECURITY, RELIABILITY, OR COMPATIBILITY.
+
+7. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR WILL NOT BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE,
+GOODWILL, USE, OR DEVICE FUNCTION, ARISING FROM OR RELATING TO THE SOFTWARE OR
+THIS LICENSE, REGARDLESS OF THE THEORY OF LIABILITY AND EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
+
+Where applicable law does not allow a complete exclusion of liability, the
+Licensor's total aggregate liability arising from or relating to the Software
+or this license will not exceed the amount you paid directly to the Licensor
+for the Software during the twelve months before the event giving rise to the
+claim.
+
+Nothing in this license excludes or limits liability that cannot lawfully be
+excluded or limited.
+
+8. TERMINATION
+
+Your permission under this license terminates automatically if you breach any
+of its terms. Upon termination, you must stop using the Software and delete all
+copies in your possession or control. Sections 3 through 9 survive termination
+to the extent necessary to give them effect.
+
+9. GENERAL
+
+If any provision of this license is held unenforceable, it will be enforced to
+the maximum extent permitted and the remaining provisions will remain in
+effect. A failure to enforce any provision is not a waiver. This license is the
+entire agreement between you and the Licensor concerning the Software and may
+be modified only by a written agreement from the Licensor or by a later license
+expressly applied to a later release.
+
+By downloading, installing, copying, or using the Software, you acknowledge
+that you have read and agree to this license. If you do not agree, do not
+download, install, copy, or use the Software.
