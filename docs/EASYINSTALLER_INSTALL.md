@@ -4,12 +4,26 @@
 
 ## English
 
+> [!IMPORTANT]
+> StreetPilot 2.37 requires Android support for 32-bit ARM applications. Devices with 64-bit processors may still be compatible if their Android operating system retains 32-bit ARM application support. Devices running a 64-bit-only Android system are incompatible with this release. Please verify this requirement before downloading or preparing the installation card.
+
 ### Requirements and limits
 
 - **Windows PC:** Windows 10 or 11 x64. Allow space for the extracted program and temporary files.
 - **ApplePie:** The head unit must run 32-bit ARM (ARM32) apps, install APKs through File Manager and expose its SD card to the Android folder picker. Installation and map updates were tested on ApplePie hardware. Other models, firmware and Android devices require separate validation. A 64-bit-only Android system cannot run this build.
 - **SD card:** Use FAT32 or exFAT if your ApplePie supports it. A file of 4 GiB or more requires exFAT. Leave enough free space on the SD card for the Garmin dataset and both APKs, and on ApplePie for a staged copy of the dataset alongside any existing data.
 - **Your files:** Supply your own lawfully obtained APK and Garmin data, with the rights to modify and use them. These files are not supplied by the project.
+
+### Optional ARM32 check with ADB
+
+If you already have ADB access to the device, run these read-only commands. Installation from an SD card still works without ADB on validated ApplePie hardware.
+
+```bash
+adb shell getprop ro.product.cpu.abilist
+adb shell getprop ro.product.cpu.abilist32
+```
+
+The first command lists the ABIs Android supports. The second lists the 32-bit subset. Look for `armeabi-v7a` or `armeabi`. If Android lists only `arm64-v8a`, this release cannot run. A 64-bit processor can run an Android build with both 64-bit and 32-bit ARM application support. ARM32 support is required, and overall compatibility still depends on the device and firmware.
 
 ### 1. Verify the download and choose your files
 
@@ -69,12 +83,26 @@ A different signer cannot update the installed APK in place. If the original ide
 
 ## 繁體中文
 
+> [!IMPORTANT]
+> StreetPilot 2.37 必須在支援 32 位元 ARM 應用程式的 Android 系統上執行。採用 64 位元處理器的裝置，只要其 Android 系統仍支援 32 位元 ARM 應用程式，仍有可能相容。僅支援 64 位元應用程式的 Android 系統則不相容於本版本。請於下載或製作安裝記憶卡前，先確認車機符合此項要求。
+
 ### 需求與限制
 
 - **Windows 電腦：** Windows 10 或 11 x64，請預留程式解壓縮及暫存檔所需的空間。
 - **ApplePie 車機：** 須能執行 32 位元 ARM（ARM32）應用程式、透過檔案管理員安裝 APK，並能透過 Android 資料夾選擇器讀取 SD 卡。安裝及地圖更新已通過 ApplePie 實機測試。其他型號、韌體及 Android 裝置仍需個別驗證。僅支援 64 位元應用程式的 Android 系統無法執行此版本。
 - **SD 記憶卡：** 請使用車機支援的 FAT32 或 exFAT 格式。若單一檔案達 4 GiB，須使用 exFAT。SD 卡須有足夠空間存放 Garmin 資料及兩個 APK。車機也須預留空間，讓新資料能在現有資料仍保留時完成複製及驗證。
 - **自行準備檔案：** 請自備合法取得的 APK 及 Garmin 資料，並具備修改及使用的權利。本專案不提供這些檔案。
+
+### 選用的 ADB 相容性檢查
+
+若您已可透過 ADB 連線至裝置，可執行下列只讀指令。在已驗證的 ApplePie 車機上，仍可透過 SD 卡安裝，無須使用 ADB。
+
+```bash
+adb shell getprop ro.product.cpu.abilist
+adb shell getprop ro.product.cpu.abilist32
+```
+
+第一行列出 Android 支援的 ABI，第二行只列出 32 位元 ABI。請確認清單包含 `armeabi-v7a` 或 `armeabi`。若 Android 只列出 `arm64-v8a`，則無法執行本版本。採用 64 位元處理器的裝置，仍可使用同時支援 64 位元及 32 位元 ARM 應用程式的 Android 系統。支援 ARM32 是必要條件，整體相容性仍取決於裝置及韌體。
 
 ### 1. 核對下載內容並準備檔案
 

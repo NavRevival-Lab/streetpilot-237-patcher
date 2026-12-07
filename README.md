@@ -10,6 +10,9 @@
 
 Prepare a StreetPilot installation card with a graphical Windows app. On validated ApplePie hardware, install from the SD card in File Manager without ADB or command-line steps.
 
+> [!IMPORTANT]
+> StreetPilot 2.37 requires Android support for 32-bit ARM applications. Devices with 64-bit processors may still be compatible if their Android operating system retains 32-bit ARM application support. Devices running a 64-bit-only Android system are incompatible with this release. Please verify this requirement before downloading or preparing the installation card.
+
 ### Quick Start
 
 1. Download **StreetPilot-EasyInstaller-1.0.0-rc.3-Windows-x64.zip** from **Assets**, extract it and run **StreetPilot EasyInstaller.exe**. First-run setup may need internet access to get missing tools.
@@ -50,6 +53,9 @@ The earlier ADB-based v0.9.0 Tech Preview remains available as historical materi
 ## 繁體中文
 
 透過 Windows 圖形介面製作 StreetPilot 安裝記憶卡。在已驗證的 ApplePie 車機上，可使用檔案管理員從 SD 卡安裝，無須使用 ADB 或輸入指令。
+
+> [!IMPORTANT]
+> StreetPilot 2.37 必須在支援 32 位元 ARM 應用程式的 Android 系統上執行。採用 64 位元處理器的裝置，只要其 Android 系統仍支援 32 位元 ARM 應用程式，仍有可能相容。僅支援 64 位元應用程式的 Android 系統則不相容於本版本。請於下載或製作安裝記憶卡前，先確認車機符合此項要求。
 
 ### 快速安裝
 
